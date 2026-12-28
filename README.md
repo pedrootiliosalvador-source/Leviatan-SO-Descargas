@@ -1,8 +1,6 @@
 # Leviatán SO — Descargas Oficiales (32 y 64 bits)
 
-Sistema operativo ligero y optimizado basado en Debian, diseñado con interfaz oscura para cuidar la vista.
-
 * **Autor:** Pedro Otilio Salvador Méndez
-* **Portal oficial de descargas:** https://github.io
-* **Repositorio y código:** https://github.com
-* **Reportar fallos o mejoras:** https://github.com
+* **Portal oficial:** https://pedrootiliosalvador-source.github.io/Leviatan-SO-Descargas/
+* **Repositorio:** https://github.com/pedrootiliosalvador-source/Leviatan-SO-Descargas
+* **Reportar fallos:** https://github.com/pedrootiliosalvador-source/Leviatan-SO-Descargas/issues
