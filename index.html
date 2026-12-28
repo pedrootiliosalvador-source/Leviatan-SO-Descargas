@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leviatán SO — Descargas Oficiales (32 y 64 bits)</title>
+  <style>
+    :root { --bg: #090b0e; --card: #11151c; --bd: #1e2633; --txt: #d8dee9; --mut: #8892b0; --c1: #38bdf8; --c2: #10b981; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: var(--bg); color: var(--txt); font-family: system-ui, -apple-system, sans-serif; line-height: 1.6; padding: 2rem 1rem 5rem; }
+    .wrap { max-width: 960px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2.5rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--bd); }
+    .hero { max-width: 440px; width: 100%; border-radius: 12px; margin: 0 auto 1rem; display: block; }
+    h1 { font-size: 1.8rem; margin-bottom: 0.4rem; }
+    .sub { color: var(--mut); font-size: 0.95rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; margin-bottom: 2.5rem; }
+    .card { background: var(--card); border: 1px solid var(--bd); border-radius: 12px; padding: 1.6rem; display: flex; flex-direction: column; justify-content: space-between; }
+    .tag { display: inline-block; font-size: 0.78rem; font-weight: 600; padding: 0.25rem 0.65rem; border-radius: 999px; margin-bottom: 0.8rem; background: rgba(56,189,248,0.12); color: var(--c1); border: 1px solid rgba(56,189,248,0.3); }
+    .tag.i386 { background: rgba(16,185,129,0.12); color: var(--c2); border-color: rgba(16,185,129,0.3); }
+    h2 { font-size: 1.35rem; margin-bottom: 0.6rem; }
+    ul { list-style: none; color: var(--mut); font-size: 0.9rem; margin-bottom: 1.4rem; }
+    li { margin-bottom: 0.4rem; padding-left: 1rem; position: relative; }
+    li::before { content: "•"; color: var(--c1); position: absolute; left: 0; }
+    .btn { display: block; text-align: center; text-decoration: none; font-weight: 600; padding: 0.85rem 1rem; border-radius: 8px; background: linear-gradient(135deg, #0284c7, #4f46e5); color: #fff; }
+    .btn.b32 { background: linear-gradient(135deg, #059669, #0284c7); }
+    .btn:hover { opacity: 0.9; }
+    .sha { margin-top: 0.8rem; font-family: monospace; font-size: 0.75rem; color: var(--mut); background: #07090c; padding: 0.5rem; border-radius: 6px; }
+    footer { text-align: center; color: var(--mut); font-size: 0.88rem; border-top: 1px solid var(--bd); padding-top: 1.5rem; }
+    footer a { color: var(--c1); text-decoration: none; margin: 0 0.5rem; }
+    .wm { position: fixed; bottom: 14px; right: 18px; width: 210px; opacity: 0.85; pointer-events: none; z-index: 1000; }
+    .wm img { width: 100%; display: block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <img src="assets/plantilla_base_negra.png" alt="Leviatán SO - Pedro Otilio Salvador Méndez" class="hero">
+      <h1>Leviatán SO — Descargas Oficiales</h1>
+      <p class="sub">Sistema operativo optimizado basado en Debian · Autor: <strong>Pedro Otilio Salvador Méndez</strong></p>
+    </header>
+    <main class="grid">
+      <section class="card">
+        <div>
+          <span class="tag">Arquitectura amd64 · 64 bits</span>
+          <h2>Leviatán SO (64 bits)</h2>
+          <ul>
+            <li>Ideal para equipos modernos y uso diario</li>
+            <li>Arranque limpio en modo oscuro (Plymouth personalizado)</li>
+            <li>Identidad y complemento Leviatán IA integrados</li>
+            <li>Compatible con USB Ventoy y máquinas virtuales QEMU</li>
+          </ul>
+        </div>
+        <div>
+          <a class="btn" href="https://github.com">Descargar ISO 64 bits (amd64)</a>
+          <div class="sha">Archivo en Release: leviatan-so-amd64.iso</div>
+        </div>
+      </section>
+      <section class="card">
+        <div>
+          <span class="tag i386">Arquitectura i386 · 32 bits</span>
+          <h2>Leviatán SO (32 bits)</h2>
+          <ul>
+            <li>Diseñado para equipos con pocos recursos o hardware clásico</li>
+            <li>Consumo mínimo de memoria RAM y disco</li>
+            <li>Incluye paquete obligatorio leviatan-branding</li>
+            <li>Compatible con arranque Legacy BIOS y Ventoy</li>
+          </ul>
+        </div>
+        <div>
+          <a class="btn b32" href="https://github.com">Descargar ISO 32 bits (i386)</a>
+          <div class="sha">Archivo en Release: leviatan-so-i386.iso</div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p>© 2026 <strong>Pedro Otilio Salvador Méndez</strong> — Leviatán SO</p>
+      <p style="margin-top:0.5rem;">
+        <a href="https://github.com">Repositorio Oficial</a> ·
+        <a href="https://github.com">Todas las versiones</a> ·
+        <a href="https://github.com">Reportar un fallo</a>
+      </p>
+    </footer>
+  </div>
+  <div class="wm"><img src="assets/watermark_transparente.png" alt="Marca de agua Leviatán SO"></div>
+</body>
+</html>
